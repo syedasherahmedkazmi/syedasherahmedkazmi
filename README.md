@@ -18,8 +18,8 @@ Computer Science Graduate | Software Engineer | Web Developer | Data Analyst | D
   <a href="https://www.linkedin.com/in/asherahmed1/">
     <img src="https://img.shields.io/badge/LinkedIn-Asher%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ahmedasher444@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ahmedasher444%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:syedasherahmedkazmi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-syedasherahmedkazmi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -416,7 +416,7 @@ I am especially interested in the intersection of:
   <a href="https://www.linkedin.com/in/AsherAhmed1/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:ahmedasher444@gmail.com">
+  <a href="mailto:syedasherahmedkazmi@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
