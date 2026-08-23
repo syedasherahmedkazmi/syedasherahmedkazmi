@@ -12,7 +12,7 @@ Computer Science Graduate | Software Engineer | Web Developer | Data Analyst | D
   <a href="https://asherahmed.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-asherahmed.vercel.app-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/AsherAhmed1">
+  <a href="https://github.com/syedasherahmedkazmi">
     <img src="https://img.shields.io/badge/GitHub-AsherAhmed1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/asherahmed1/">
@@ -373,34 +373,18 @@ I am especially interested in the intersection of:
 ## GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AsherAhmed1&theme=tokyonight" alt="GitHub profile stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AsherAhmed1&theme=tokyonight&utcOffset=5" alt="Productive time" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=syedasherahmedkazmi&theme=tokyonight" alt="GitHub profile stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=syedasherahmedkazmi&theme=tokyonight&utcOffset=5" alt="Productive time" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AsherAhmed1&theme=tokyonight" alt="Repositories per language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AsherAhmed1&theme=tokyonight" alt="Most committed languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=syedasherahmedkazmi&theme=tokyonight" alt="Repositories per language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=syedasherahmedkazmi&theme=tokyonight" alt="Most committed languages" />
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AsherAhmed1&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=syedasherahmedkazmi&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 </p>
-
----
-
-## Publications
-
-- **Human or AI? Transformer-Based Detection of AI-Generated Financial Content** - MDPI, 2025
-- **Multi-Class Visual Cyberbullying Detection using Deep Neural Networks (CVID Dataset)** - MDPI, 2024
-
----
-
-## Certifications
-
-- **Associate Data Scientist** - DataCamp
-- **Data Analyst** - DataCamp
-- **Machine Learning Specialization** - DeepLearning.AI / Stanford University
-- **Python for Everybody** - University of Michigan
 
 ---
 
@@ -410,7 +394,7 @@ I am especially interested in the intersection of:
   <a href="https://asherahmed.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/AsherAhmed1">
+  <a href="https://github.com/syedasherahmedkazmi">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/AsherAhmed1/">
